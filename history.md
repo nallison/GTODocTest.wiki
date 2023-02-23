@@ -1,0 +1,1 @@
+GlideTime Online has been developed from a system that Alan Walls developed for a gliding club in Colorado.  He has adapted it for use with Canterbury Gliding Club and added new features and reports to support "our way of doing" club gliding.
