@@ -1,6 +1,6 @@
 1. About GTO
     1. [Introduction](./introduction)
-    1. [History](./history.md)
+    1. [History](./history)
     1. [Contacts](./contacts)
 1. Getting Started
     1. [Login](login)
@@ -16,4 +16,4 @@
     1. [LAST 30 DAYS](./last_30_days) 
     1. [REPORTS & ADMIN](./reports_admin)
 1.  Flight Following
-    1. [Tracking](./tracking.md)
+    1. [Tracking](./tracking)
