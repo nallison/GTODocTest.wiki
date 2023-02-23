@@ -1,5 +1,5 @@
 1. About GTO
-    1. [Introduction](./introduction.md)
+    1. [Introduction](./introduction)
     1. [History](./history.md)
     1. [Contacts](./contacts)
 1. Getting Started
