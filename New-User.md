@@ -1,0 +1,1 @@
+Our club members need to have their own login, trigraph (three letter billing code) and password.
