@@ -1,5 +1,5 @@
 # What is GlideTime Online?
-GlideTime Online (GTO) is a multi-user, web-based application that records glider flights and provides flight following, costing, engineering and logbook outputs for club officers and individual pilots. GTO is a replacement for GlideTime, but being online it is also much more. This is a tool for everybody, not just a tool for today's Duty Pilot.
+GlideTime Online (GTO) is a multi-user, web-based application that records glider flights and provides flight following, costing, engineering and logbook outputs for club officers and individual pilots.
 
 Two primary objectives for the Canterbury Gliding Club instance are to: 
 1. Increase glider flying hours
