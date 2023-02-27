@@ -13,7 +13,7 @@ Once your account has been set up, GTO will email you a password to get you star
 GTO uses a three letter billing code for pilots. Much like PB, CC and MQ identify club gliders, everybody will have a **unique** personal three letter billing code. Choose any three letters you like (as long as they haven't been used already). For example, Alan's middle name is "James" so he's using AJW. No prizes for guessing who KEV, WAL and ICE are assigned to.
 
 # First Login
-Once your account is setup you can login and youwill arrive at the Main page:
+Once your account is setup you can login and you will arrive at the Main page:
 
 ![GTO Member is Logged in](./images/GTO_Member_LoggedIn.png)
 
@@ -25,6 +25,6 @@ If you own a private glider please update your glider details. From the Main pag
 
 ![Main Manage Gliders](./images/GTO_ManageGliders.png)
 
-Scroll to th eglider you wish to update and click the Edit Glider button on the right hand side and edit the details: 
+Scroll to the glider you wish to update and click the Edit Glider button on the right hand side and edit the details: 
 
 ![Edit Glider](./images/GTO_EditGlider.png)
