@@ -1,5 +1,5 @@
 # Getting Login Credentials
-GTO is an online database and we need everybody to have individual accounts.  To get started please email the [GTO webmaster]<awalls@walls.net.nz?subject=GlideTime%20Online%20Support> and send three pieces of information:
+GTO is an online database and we need everybody to have individual accounts.  To get started please email the GTO webmaster <awalls@walls.net.nz> and send three pieces of information:
 
 1. Your name.
 
