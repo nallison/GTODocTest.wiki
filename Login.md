@@ -8,3 +8,5 @@ This is the web page you land on: you need to enter your credentials for either 
 
 ![GTO Duty Login](./images/GTO_Login_Duty.png)
 
+# How do I get Credentials to log in?
+If you haven't registered then please follow the instructions in the [New User page](./New_user)
