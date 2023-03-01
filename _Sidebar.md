@@ -1,4 +1,4 @@
-# Cntents
+# Contents
 
 1. About GTO
     1. [Introduction](./Introduction)
