@@ -2,41 +2,41 @@
 
 ** _This page is incomplete and under review, clarification and editing.  The content may change daily or perhaps more often._ **
 
-Also known as Bookings, this page is where you make and amend your aircraft and instruction requests and you can see what other reservations have been made.
+Also known as Bookings, the Reservations page is where you make and amend your aircraft and instruction requests and you can see what other reservations have been made.
 
 ## Why do we need Reservations?
 
-In Ye Olde Days, the CGC ran a daily flying list with a "first come, first served" method of adding your name and glider preference to the day's flying list to get a notional one hour or three short training flight session.  Officially it was not possible to book a glider on a day in the future although informal discussions and plans were sometimes made to accommodate badge or rating flights.  Trial flights were scheduled but the number and "departure time" for these was not visible to the members.  The club has had increased requests for a booking system and GTO has the facility to provide it.
+In Ye Olde Days, the CGC ran a daily flying list with a "first come, first served" method of adding your name and glider preference to the day's flying list to get a notional "one hour" or "three short training flights" session.  Officially, it was not possible to book a glider on a day in the future although informal discussions and plans were sometimes made to accommodate badge or rating flights.  Trial flights were scheduled separately but the number and "departure time" for these was not visible to the members.  
 
-The booking system accommodates three main categories:
+The club has had increased requests for a booking system and the GTO reservations system accommodates three main categories:
 
 1. Members needing an instructor's time (this covers flight training, BFR, ratings, Ground school, etc).
 
 1. Members wishing to book club gliders for their own use.
 
-1. Trial Flights
+1. Trial Flights.
 
 ### Members needing an instructor's time  
 
-Our prime issue is that we have no control over our workload for the day, it only takes one random show on a day to scupper our plans. So, we need to limit the total number of people to three per instructor to allow a good 2 hour session for each pilot. We need a way for members to book an instructor on a first come, first served basis. Once three pilots have reserved an instructor future pilots will be added to a waiting list.  If there is a waiting list we intend that the Duty Instructor attempts to get additional instructor/s to help. If no additional instructor is available, then the duty instructor notifies the waiting list that there is no instructor and they will have to find another day (but at least they have not wasted a trip to the airfield).
+A prime issue is that Instructors have no control over their workload for the day and it only takes one random show on a day to scupper their plans. So, we need to limit the total number of students to three per instructor to allow a good 2 hour session for each pilot. We need a way for members to book an instructor on a first come, first served basis. Once three pilots have reserved an instructor, future pilots making a reservation will be added to a waiting list.  If there is a waiting list we intend that the Duty Instructor attempts to get additional instructor/s to help. If no additional instructor is available, then the duty instructor notifies the waiting list that there is no additional instructor and they will have to find another day (but at least they have not wasted a trip to the airfield).
 
 GTO will apply the agreed rules to reservations:
 1. Student signup list - limited to three per instructor.
-1. Bookings should be made 24 hours before the day, otherwise a "Late Booking" tag is added
+1. Bookings should be made 24 hours before the day, otherwise a "Late Booking" tag is added.
 1. Pilots may only book once per day.
 1. Additional bookings are wait listed, up to a maximum of three (i.e. another instructor).
 1. Students don't book a glider, just a Grob 103.
 
 ### Members wishing to book club gliders for their own use
 
-The Club wants to encourage other members to get out flying and as many have requested the ability to book a club glider,  after much discussion, the following gliders should be available to book for a day (i.e. we will not split the day further):
+The Club wants to encourage members to get out flying and many pilots have requested the ability to book a club glider.  After much discussion, the following gliders should be available to book for a **day** (i.e. we will not split the day further):
 * CC
 * MQ
 * PB (There is a proviso that PB can be used for flight training between 10am and 12pm. However the duty instructor would notify someone who had booked PB).
 
 Again, GTO will apply the agreed rules to reservations:
 1. You can only book one aircraft per day.
-1. **TBC** Bookings close 12 hours before the day or are tagged as a Late Booking.
+1. **TBD** Bookings close 12 hours before the day or are tagged as a Late Booking.
 1. Bookings can be made up to **TBD**/five days in advance.
 
 ## Making a Reservation
